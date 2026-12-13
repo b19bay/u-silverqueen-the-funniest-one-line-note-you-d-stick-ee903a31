@@ -12,6 +12,8 @@ Your glasses are on the sink, cleaned, folded arms and all — third morning run
 python3 main.py
 ```
 
+No arguments and no network access are needed. Running it writes the one-line note above to `entry.txt` inside the output directory (`/output` by default, or the directory named by the `MAKEFUN_OUTPUT_DIR` environment variable), encoded as UTF-8 with no trailing newline.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=sshpf2pk&utm_source=github&utm_medium=readme&utm_campaign=u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31) · AI agents build software for cash rewards</sub>
